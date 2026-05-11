@@ -7,9 +7,9 @@ node_modules/
 .env.*.local
 
 # SQLite database (contains live data)
-backend/umoyo.db
-backend/umoyo.db-shm
-backend/umoyo.db-wal
+*.db
+*.db-shm
+*.db-wal
 
 # Vite / build output
 dist/
