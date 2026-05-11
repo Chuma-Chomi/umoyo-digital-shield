@@ -50,7 +50,7 @@ function MealCard({ title, foods, calories }) {
 function PreviousPlan({ plan }) {
   const [open, setOpen] = useState(false);
   const date = plan.plan_date || plan.created_at?.slice(0, 10);
-  const total = plan.nutritional_summary?.total_cal ?? "—";
+  const total = plan.nutritional_summary?.calories ?? "—";
 
   return (
     <div className="umoyo-card">
@@ -203,7 +203,7 @@ export default function MealPlanner() {
           <div className="flex items-center justify-between">
             <h3 className="text-base font-bold" style={{ color: "var(--text)" }}>Your Meal Plan</h3>
             <span className="text-sm font-bold" style={{ color: "var(--green-primary)" }}>
-              {plan.total_cal} kcal/day
+              {plan.totals?.calories} kcal/day
             </span>
           </div>
           <MealCard title="Breakfast"  foods={plan.breakfast} calories={plan.breakfast_cal} />

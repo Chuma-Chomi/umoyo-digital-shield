@@ -19,6 +19,7 @@ app.use("/api/auth/login", loginLimiter);
 app.use("/api/auth",      require("./routes/auth"));
 app.use("/api/locations", require("./routes/location"));
 app.use("/api/community", authenticate, require("./routes/community"));
+app.use("/api/school",    require("./routes/school"));
 app.use("/api/clinic",    authenticate, require("./routes/clinic"));
 app.use("/api/market",    require("./routes/market"));
 app.use("/api/healer",    require("./routes/healer"));
