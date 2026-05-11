@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"c:\\\\Users\\\\dell 3190\\\\umoyo-digital-shield\\\\frontend\\\\src\" -Recurse | Where-Object { $_.PSIsContainer } | Select-Object FullName)"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Environment variables (never commit secrets)
+.env
+.env.local
+.env.*.local
+
+# SQLite database (contains live data)
+backend/umoyo.db
+backend/umoyo.db-shm
+backend/umoyo.db-wal
+
+# Vite / build output
+dist/
+.vite/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
